@@ -1,0 +1,24 @@
+{
+  "originHash" : "e0860271951a073beca748dde56cb0161034e0d2565f17502751d9a2d8a21e96",
+  "pins" : [
+    {
+      "identity" : "cocoaasyncsocket",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/robbiehanson/CocoaAsyncSocket.git",
+      "state" : {
+        "revision" : "dbdc00669c1ced63b27c3c5f052ee4d28f10150c",
+        "version" : "7.6.5"
+      }
+    },
+    {
+      "identity" : "sjuikit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/moxcomic/SJUIKit.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "78e8b711af061d2240db791a0b1cab92b19d0306"
+      }
+    }
+  ],
+  "version" : 3
+}

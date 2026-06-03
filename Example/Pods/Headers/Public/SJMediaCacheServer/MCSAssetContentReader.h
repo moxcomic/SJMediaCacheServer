@@ -1,1 +1,0 @@
-../../../../../SJMediaCacheServer/Core/Asset/MCSAssetContentReader.h
